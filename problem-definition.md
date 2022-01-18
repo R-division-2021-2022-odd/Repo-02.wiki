@@ -18,7 +18,7 @@ QUESTIONS AND ANSWERS:
 
 5.what must be the price of the machine?
 
-->within 10000.
+->within 6000.
 
 6.must alert after completion?
 
@@ -59,6 +59,6 @@ QUESTIONS AND ANSWERS:
 |portable|completion time atleast 5 minutes|alert light  after completion|
 |all size of cups to be crushed|less noisy|insert the cups to the crusher|
 |ecofriendly|weight of the machine must be within 15 kgs|crush the cups|
-|User-friendly|budget within 10000|move the cups into the outlet|
+|User-friendly|budget within 6000||
 
-Problem definition: Design a paper cup crushing machine which is semi-automatic,portable and crush all sort of cups irrespective of their size and must be eco-friendly.must have dimensions 2ft*3ft*2ft and must complete the task within 5 minutes.must be less noisy and weigh within 15 kgs.machine must insert the cups into the crusher, crush it and once the task is completed it must alert with a light.
+Problem definition: Design a paper cup crushing machine which is semi-automatic,portable and crush all sort of cups irrespective of their size and must be eco-friendly.Must have dimensions 2ft*3ft*2ft and must complete the task within 5 minutes.must be less noisy and weigh within 15 kgs.machine must insert the cups into the crusher, crush it and once the task is completed it must alert with a light.
