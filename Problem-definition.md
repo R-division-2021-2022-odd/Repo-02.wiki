@@ -1,3 +1,4 @@
+# PROBLEM DEFINITION
 ## Question and Answer
 **Table 1: Questions and answers**
 |Sl No|Question|Answer|Objective/Function/Constraint|
@@ -14,7 +15,7 @@
 |10|What kind of alert system it needs?|LED light|Function|
 |11|Size of cup to be crushed?|5-10 cm|Constraint|
 |12|What other features are expected?|Try to make it less noisy|Function|
-##  Identifying Client's Objectives
+## 1.1 Identifying Client's Objectives
 _Step 1: Prepare a list of design objectives_
 
 **Table 2: Objectives identified**
