@@ -1,4 +1,4 @@
-## Mechanism for crushing the cups.
+## Mechanism for crushing the cups.(by rutvi revankar)
 [![IMG_20220120_180040](https://user-images.githubusercontent.com/97243835/150339631-0509a35c-107b-4b3b-a7f2-8e4ef4d249c2.jpg)](mech)
 
 # mechanism:
