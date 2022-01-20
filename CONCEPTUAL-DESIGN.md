@@ -1,0 +1,6 @@
+## MATERIALS REQUIRED
+|SL.NO|MATERIALS|IMAGE|QUANTITY|
+|-----|---------|-----|--------|
+|1.|CONVEYOR BELT||1|
+|2.|ROLLER||3|
+|3.|MOTOR||1|
