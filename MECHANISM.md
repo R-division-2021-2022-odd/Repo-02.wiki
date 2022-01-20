@@ -4,3 +4,8 @@
 # mechanism:
 The mechanism is totally based on roller and conveyor belt. here we are going to make use of 3 rollers and a conveyor belt.**roller A** IS CONNECTED TO **roller B**.**roller B and C** are connected together by a conveyor belt.**roller B** is connected to a motor which helps in rotating the **roller B**.**roller B** moves in anticlockwise direction and rotates **roller C** in anticlockwise direction.as the rollers start moving the conveyor belt also starts moving.the cups are put onto the conveyor belt which then moves the cups in between the **roller B** and **roller A** and cup gets crushed between them and successfully come out of the rollers.
 
+## Mechanism of hydraulic cup crusher.(by kshitij singh)
+![]([[![](https://hips.hearstapps.com/pop.h-cdn.co/assets/17/39/1506876587-crushing-huge-pile-of-pulp-with-hydraulic-press.gif?resize=1600:*)]])
+
+# mechanism:
+ The concept of cup crusher is based on Pascal's Principle, whereas for an enclosed vessel, the pressure is transmitted uniformly to every portion of the fluid. If the external pressure is applied to a confined fluid, the pressure at every point within the fluid increase by that amount. In this model, a small input force is used to exert a large output force by making the area of the output piston larger than the area of the input piston. This model is practical for public use, handicaps and even children. Less effort is required for the crushing process regardless of the cup size. 
