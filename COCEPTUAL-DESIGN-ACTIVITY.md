@@ -7,3 +7,6 @@
 |COST|6|-|DATUM|+|+|
 |+ SCORE||||||
 | -SCORE||-2|0|-20|-11|
+
+FUNCTIONAL CLUSTERING
+![IMG-20220121-WA0018](https://user-images.githubusercontent.com/97243835/150515001-35db4720-1662-4b17-a7fb-57fc8564832b.jpg)
