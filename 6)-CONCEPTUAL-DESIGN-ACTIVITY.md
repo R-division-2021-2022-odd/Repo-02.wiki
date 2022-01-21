@@ -17,4 +17,5 @@
 | -SCORE||-2|0|-20|-11|
 
 FUNCTIONAL CLUSTERING
-![IMG-20220121-WA0018](https://user-images.githubusercontent.com/97243835/150515001-35db4720-1662-4b17-a7fb-57fc8564832b.jpg)
+
+![IMG-20220121-WA0029](https://user-images.githubusercontent.com/97243835/150517537-3107f347-dac1-4f1c-bb94-dbb8e329703f.jpg)
