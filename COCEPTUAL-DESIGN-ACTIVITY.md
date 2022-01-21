@@ -1,3 +1,11 @@
+
+![IMG_20220121_162826](https://user-images.githubusercontent.com/97243835/150515829-4b216fa3-791c-47b5-909e-09d64e683153.jpg)
+
+
+
+
+
+## BASED ON DESIGN 2
 |DESIGN OBJECTIVES|WEIGHT|DESIGN IDEA 1|DESIGN IDEA 2|DESIGN IDEA 3|DESIGN IDEA 4|
 |-----------------|------|-------------|-------------|-------------|-------------|
 |SAFETY|9|+|DATUM|--|-|
