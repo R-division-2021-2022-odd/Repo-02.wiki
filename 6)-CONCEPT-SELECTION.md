@@ -22,5 +22,6 @@
 |SCORE(-)||6|0|17|6|
 |TOTAL||32|0|1|29|
 
-The above pugh chart is made based on the design 1
+from the above pugh chart design 1 is selected
+![IMG_20220124_090211](https://user-images.githubusercontent.com/97243835/151107487-33a185d8-0c44-4ddb-b354-32b8242b0ff2.jpg)
 
