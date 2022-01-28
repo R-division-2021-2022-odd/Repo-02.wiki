@@ -1,31 +1,16 @@
 # Function Clustering
 ![IMG_20220128_010551](https://user-images.githubusercontent.com/97243835/151431346-bc2bc1b6-2a3e-45f0-bc68-7bcd1c1ba9d2.jpg)
-## Subsystems
-Subsystem 1
+## Subsystems interaction
+|sr.no|interaction|description|
+|-----|-----------|-----------|
+|1|energy|there is exchange of energy between the subsystems, the electrical energy is converted to mechanical energy.the electrical energy starts the motor and as the motor moves there is a mechanical energy associated with the rollers and conveyor belt|
+|2|material|there is no interaction|
+|3|data|there is a transfer of data to the crushers|
 
-|Materials used|Functions|Energy|
-|--------------|---------|------|
-|a)switch|to start the machine|electrical|
-|b)sensor|to sense the cups|electrical|
-|c) conveyor belt|to move the cups|mechanical|
-
-Subsystem 2
-|Materials used|Functions|Energy|
-|--------------|---------|------|
-|a)roller|to crush the cups|mechanical|
-|b) conveyor belt|to move cups into the roller|mechanical|
-|c) buzzer sensor|to alert if not crushed|electrical|
-
-there is a interaction between subsystem 1 and 2 as the conveyor belt moves with the help of roller
-
-Subsystem 3
-|Materials used|Functions|Energy|
-|--------------|---------|------|
-|a)paper box|for storing crushed cups|-|
-|b)light sensor|to alert after completion.|electrical|
-
-
-
-
-
+# interaction with subsystem 1
+|interaction|subsystem 2|subsystem 3|
+|-----------|-----------|-----------|
+|energy|yes|yes|
+|material|yes|yes|
+|data|yes|yes|
 
