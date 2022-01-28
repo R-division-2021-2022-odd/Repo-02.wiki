@@ -3,13 +3,15 @@
 ## subsystems
 Subsystem 1
 
-Materials used:
+|Materials used|Functions|Energy|
+|--------------|---------|------|
+|a)switch|to start the machine|electrical|
+|b)sensor|to sense the cups|electrical|
+|c) conveyor belt|to move the cups|mechanical|
 
-a)switch:to start the machine
 
-b)sensor:to sense the cups
 
-c) conveyor belt:to move the cups
+
 
 ENERGY:here electrical energy is converted to mechanical energy.
 
