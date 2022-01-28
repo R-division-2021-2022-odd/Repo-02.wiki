@@ -31,7 +31,13 @@ design 1
 |3|portability|+6|it has wheels below|
 |4|use of standard parts|+8|the parts used are much standard|
 |5|cost effective|+6|as the cost of conveyor belt is very less|
+
+DESIGN 3
+|SI NO|objective|score|description|
+|-----|---------|-----|-----------|
+|1|safety|-9|
 Design 4
+
 |SI NO|objective|score|description|
 |-----|---------|-----|-----------|
 |1|safety|9|there is manual work and the crushing chamber will be covered with some outer layer|
