@@ -16,3 +16,21 @@
 
 there is a interaction between the subsystems as the roller and conveyor belt are connected togather.as the roller moves,it rotates the conveyor belt.the conveyor belt moves the cup( i.e material) into the rollers , hence there is the transfer of energy and material between the subsystems.the data transfer takes place when there is a alert  from alert sensor.
 
+# interaction with subsystem 2
+|interaction|subsystem 1|subsystem 3|
+|-----------|-----------|-----------|
+|energy|yes|yes|
+|material|yes|yes|
+|data|yes|yes|
+
+there is a interaction between the subsytems the energy converted here is from electrical to mechanical.material transfered is cup.data transfer takes place through the sensors.
+# interaction with subsystem 3
+|interaction|subsystem 1|subsystem 2|
+|-----------|-----------|-----------|
+|energy|yes|yes|
+|material|yes|yes|
+|data|yes|yes|
+
+there is a interaction between the subsytems the energy converted here is from electrical to mechanical.material transfered is cup.data transfer takes place through the sensors.
+
+
