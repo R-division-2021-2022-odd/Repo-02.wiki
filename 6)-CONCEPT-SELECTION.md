@@ -22,6 +22,15 @@
 |SCORE(-)||6|0|17|6|
 |TOTAL||32|0|1|29|
 
+design 1
+
+|sl.no|objective|score|description|
+|-----|---------|-----|-----------|
+|1|safety|+18|there is no contact between the rollers and other electrical components of the machine|
+|2|ease of use|+8|it is easy to use as the process is very simple|
+|3|portability|+6|it has wheels below|
+|4|use of standard parts|+8|the parts used are much standard|
+|5|cost effective|+6|as the cost of conveyor belt is very less|
 
 
 from the above pugh chart design 1 is selected
