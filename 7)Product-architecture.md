@@ -9,28 +9,21 @@ Subsystem 1
 |b)sensor|to sense the cups|electrical|
 |c) conveyor belt|to move the cups|mechanical|
 
-
-
-
-
-ENERGY:here electrical energy is converted to mechanical energy.
-
 Subsystem 2
-
-Materials used:
-
-a)roller:to crush the cups
-
-b) conveyor belt:to move cups into the roller
-
-c) buzzer sensor:to alert if not crushed
-
-ENERGY: mechanical and electrical
+|Materials used|Functions|Energy|
+|--------------|---------|------|
+|a)roller|to crush the cups|mechanical|
+|b) conveyor belt|to move cups into the roller|mechanical|
+|c) buzzer sensor|to alert if not crushed|electrical|
 
 Subsystem 3
+|Materials used|Functions|Energy|
+|--------------|---------|------|
+|a)paper box|for storing crushed cups|-|
+|b)light sensor|to alert after completion.|electrical|
 
-Materials used:
 
-a)paper box:for storing crushed cups
 
-b)light sensor:to alert after completion.
+
+
+
