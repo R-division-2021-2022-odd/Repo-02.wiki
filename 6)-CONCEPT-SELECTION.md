@@ -31,7 +31,14 @@ design 1
 |3|portability|+6|it has wheels below|
 |4|use of standard parts|+8|the parts used are much standard|
 |5|cost effective|+6|as the cost of conveyor belt is very less|
-
+Design 4
+|SI NO|objective|score|description|
+|-----|---------|-----|-----------|
+|1|safety|9|there is manual work and the crushing chamber will be covered with some outer layer|
+|2|ease of use|8|it is easy to work as there is high technology|
+|3|portability|6|it is lighter to carry |
+|4|use of standard parts|-6|the parts used in this machine are standard|
+|5|cost effective|12|cost of blades are low and overall cost of the materials used in this machine is low|
 
 from the above pugh chart design 1 is selected
 ![IMG_20220124_090211](https://user-images.githubusercontent.com/97243835/151107487-33a185d8-0c44-4ddb-b354-32b8242b0ff2.jpg)
