@@ -16,6 +16,8 @@ Subsystem 2
 |b) conveyor belt|to move cups into the roller|mechanical|
 |c) buzzer sensor|to alert if not crushed|electrical|
 
+there is a interaction between subsystem 1 and 2 as the conveyor belt moves with the help of roller
+
 Subsystem 3
 |Materials used|Functions|Energy|
 |--------------|---------|------|
