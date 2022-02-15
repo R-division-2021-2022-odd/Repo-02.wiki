@@ -36,7 +36,7 @@ DESIGN 3
 
 |SI NO|objective|score|description|
 |-----|---------|-----|-----------|
-|1|safety|-9|it is too safer as it contains some harmful eqipments|
+|1|safety|-9|it is not safer as it contains some harmful eqipments|
 |2|ease of use|-8|it is not so easy to work as the process involved in crushing is long|
 |3|portability|6|it is easy to move|
 |4|use of standard parts|6|the parts used in this machine is quite standard|
