@@ -6,7 +6,16 @@ CIRCUIT DAIGRAM
 ![Screenshot_2022-02-26-23-49-56-94_40deb401b9ffe8e1df2f1cc5ba480b12](https://user-images.githubusercontent.com/97243835/155855469-7a173445-58a7-4046-8192-e67fd28eb126.jpg)
 
 FLOWCHART
+
 BILL OF MATERIALS
+| Sr.No. | Name of component | Materials Type | Description | Quantity | Price |
+| - | - | - | - | - | - |
+|1|Switch|Plastic|to start the machine|1|Rs.50|
+|2|Box|foam sheet|-|1|Rs.100|
+|3|Aurdino|Electric component|control the system|1|Rs.1400|
+|4|Wires|Aluminium|Making connection|50 m|Rs.50|
+|5|Total amount of subsystem 1|-|-|-|Rs.1600|
+
 # SUBSYSTEM 2(CRUSHING UNIT)
 ![IMG_20220226_235832](https://user-images.githubusercontent.com/97243835/155855502-5e12b070-133d-4406-b54c-38e8b5517895.jpg)
 3D MODEL FOR CRUSHING UNIT
@@ -14,7 +23,15 @@ CIRCUIT DAIGRAM
 ![Screenshot_2022-02-26-23-49-40-94_40deb401b9ffe8e1df2f1cc5ba480b12](https://user-images.githubusercontent.com/97243835/155855571-6fb3c188-39bc-4511-b921-b62e8fcb4d7c.jpg)
 
 FLOWCHART
+
 BILL OF MATERIALS
+| Sr.No. | Name of component | Materials Type | Description | Quantity | Price |
+| - | - | - | - | - | - |
+|1|Roller|Steel|to move the conveyor belt|3|Rs.2000|
+|2|Conveyor belt|Rubber|to move the cups|1|Rs.1500|
+|3|Motor|Steel|to rotate the rollers|1|Rs.2000|
+|4|Total amount of subsystem 2|-|-|-|Rs.5500|
+
 # SUBSYSTEM 3
 3D MODEL FOR DISPOSAL OF CUPS
 ![IMG_20220226_235914](https://user-images.githubusercontent.com/97243835/155855635-77fa8f9d-d7c1-4cdd-b223-a5029c0ae334.jpg)
@@ -24,4 +41,11 @@ CIRCUIT DAIGRAM
 ![Screenshot_2022-02-26-23-49-56-94_40deb401b9ffe8e1df2f1cc5ba480b12](https://user-images.githubusercontent.com/97243835/155855469-7a173445-58a7-4046-8192-e67fd28eb126.jpg)
 
 FLOWCHART
+
 BILL OF MATERIALS
+| Sr.No. | Name of component | Materials Type | Description | Quantity | Price |
+| - | - | - | - | - | - |
+|1|Indicator LED(bulb)|Electric component|to alert after completion|1|Rs.30|
+|2|Box|Plastic|to hold crushed cups|1|Rs.100|
+|3|Total amount of Subsystem 3|-|-|-|Rs.130|
+
