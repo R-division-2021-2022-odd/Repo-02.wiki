@@ -19,8 +19,9 @@ BILL OF MATERIALS
 3D MODEL FOR DISPOSAL OF CUPS
 ![IMG_20220226_235914](https://user-images.githubusercontent.com/97243835/155855635-77fa8f9d-d7c1-4cdd-b223-a5029c0ae334.jpg)
 
-![Screenshot_2022-02-26-23-49-40-94_40deb401b9ffe8e1df2f1cc5ba480b12](https://user-images.githubusercontent.com/97243835/155855571-6fb3c188-39bc-4511-b921-b62e8fcb4d7c.jpg)
 
 CIRCUIT DAIGRAM
+![Screenshot_2022-02-26-23-49-56-94_40deb401b9ffe8e1df2f1cc5ba480b12](https://user-images.githubusercontent.com/97243835/155855469-7a173445-58a7-4046-8192-e67fd28eb126.jpg)
+
 FLOWCHART
 BILL OF MATERIALS
