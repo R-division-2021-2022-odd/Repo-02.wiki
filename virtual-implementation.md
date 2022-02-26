@@ -3,6 +3,8 @@
 ![IMG_20220226_235709](https://user-images.githubusercontent.com/97243835/155855324-d11c107e-35a6-425c-ae56-cefab760b041.jpg)
 
 CIRCUIT DAIGRAM
+![Screenshot_2022-02-26-23-49-56-94_40deb401b9ffe8e1df2f1cc5ba480b12](https://user-images.githubusercontent.com/97243835/155855469-7a173445-58a7-4046-8192-e67fd28eb126.jpg)
+
 FLOWCHART
 BILL OF MATERIALS
 # SUBSYSTEM 2
