@@ -11,10 +11,14 @@ BILL OF MATERIALS
 ![IMG_20220226_235832](https://user-images.githubusercontent.com/97243835/155855502-5e12b070-133d-4406-b54c-38e8b5517895.jpg)
 3D MODEL FOR CRUSHING UNIT
 CIRCUIT DAIGRAM
+![Screenshot_2022-02-26-23-49-40-94_40deb401b9ffe8e1df2f1cc5ba480b12](https://user-images.githubusercontent.com/97243835/155855571-6fb3c188-39bc-4511-b921-b62e8fcb4d7c.jpg)
+
 FLOWCHART
 BILL OF MATERIALS
 # SUBSYSTEM 3
 3D MODEL FOR DISPOSAL OF CUPS
+![IMG_20220226_235914](https://user-images.githubusercontent.com/97243835/155855635-77fa8f9d-d7c1-4cdd-b223-a5029c0ae334.jpg)
+
 ![Screenshot_2022-02-26-23-49-40-94_40deb401b9ffe8e1df2f1cc5ba480b12](https://user-images.githubusercontent.com/97243835/155855571-6fb3c188-39bc-4511-b921-b62e8fcb4d7c.jpg)
 
 CIRCUIT DAIGRAM
