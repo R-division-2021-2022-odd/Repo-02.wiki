@@ -5,7 +5,8 @@
 CIRCUIT DAIGRAM
 ![Screenshot_2022-02-26-23-49-56-94_40deb401b9ffe8e1df2f1cc5ba480b12](https://user-images.githubusercontent.com/97243835/155855469-7a173445-58a7-4046-8192-e67fd28eb126.jpg)
 
-FLOWCHART
+FLOW CHART
+![](file:///C:/Users/sanja/Downloads/SCAMPER%20strategy%20for%20innovative%20thinking.pdf)WCHART
 
 BILL OF MATERIALS
 | Sr.No. | Name of component | Materials Type | Description | Quantity | Price |
