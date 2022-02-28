@@ -16,6 +16,7 @@ BILL OF MATERIALS
 |4|Wires|Aluminium|Making connection|50 m|Rs.50|
 |5|Total amount of subsystem 1|-|-|-|Rs.1600|
 
+
 # SUBSYSTEM 2(CRUSHING UNIT)
 ![IMG_20220226_235832](https://user-images.githubusercontent.com/97243835/155855502-5e12b070-133d-4406-b54c-38e8b5517895.jpg)
 3D MODEL FOR CRUSHING UNIT
@@ -23,7 +24,7 @@ CIRCUIT DAIGRAM
 ![Screenshot_2022-02-26-23-49-40-94_40deb401b9ffe8e1df2f1cc5ba480b12](https://user-images.githubusercontent.com/97243835/155855571-6fb3c188-39bc-4511-b921-b62e8fcb4d7c.jpg)
 
 FLOWCHART
-
+https://d.docs.live.net/d7dae7cd0cdab1a0/Desktop/FLOWCHART.docx
 BILL OF MATERIALS
 | Sr.No. | Name of component | Materials Type | Description | Quantity | Price |
 | - | - | - | - | - | - |
