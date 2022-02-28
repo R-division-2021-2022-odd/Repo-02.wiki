@@ -24,7 +24,7 @@ CIRCUIT DAIGRAM
 ![Screenshot_2022-02-26-23-49-40-94_40deb401b9ffe8e1df2f1cc5ba480b12](https://user-images.githubusercontent.com/97243835/155855571-6fb3c188-39bc-4511-b921-b62e8fcb4d7c.jpg)
 
 FLOWCHART
-https://d.docs.live.net/d7dae7cd0cdab1a0/Desktop/FLOWCHART.docx
+![](https://d.docs.live.net/d7dae7cd0cdab1a0/Desktop/FLOWCHART.docx)
 BILL OF MATERIALS
 | Sr.No. | Name of component | Materials Type | Description | Quantity | Price |
 | - | - | - | - | - | - |
