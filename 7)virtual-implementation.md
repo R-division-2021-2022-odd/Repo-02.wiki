@@ -39,7 +39,7 @@ BILL OF MATERIALS
 
 # SUBSYSTEM 3
 3D MODEL FOR DISPOSAL OF CUPS
-![IMG_20220226_235914](https://user-images.githubusercontent.com/97243835/155855635-77fa8f9d-d7c1-4cdd-b223-a5029c0ae334.jpg)
+![IMG_20220301_203027](https://user-images.githubusercontent.com/97243835/156747219-e8f6a4e2-efe1-4095-9861-e5cc558582e4.jpg)
 
 
 CIRCUIT DAIGRAM
