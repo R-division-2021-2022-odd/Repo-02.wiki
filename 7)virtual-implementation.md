@@ -53,6 +53,10 @@ BILL OF MATERIALS
 |1|Indicator LED(bulb)|Electric component|to alert after completion|1|Rs.30|
 |2|Box|Plastic|to hold crushed cups|1|Rs.100|
 |3|Total amount of Subsystem 3|-|-|-|Rs.130|
+
+
+
+
 Assembly of subsystems
 ![IMG_20220301_203027](https://user-images.githubusercontent.com/97243835/156747219-e8f6a4e2-efe1-4095-9861-e5cc558582e4.jpg)
 
