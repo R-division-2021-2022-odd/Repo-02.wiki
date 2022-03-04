@@ -1,6 +1,7 @@
 # SUBSYSTEM 1 
 3D MODEL FOR INTAKE OF CUPS
-![IMG_20220226_235709](https://user-images.githubusercontent.com/97243835/155855324-d11c107e-35a6-425c-ae56-cefab760b041.jpg)
+![IMG_20220301_202835](https://user-images.githubusercontent.com/97243835/156746447-a567a986-0a2c-4a4a-a545-4c9f8c4498d7.jpg)
+
 
 CIRCUIT DAIGRAM
 ![Screenshot_2022-02-26-23-49-56-94_40deb401b9ffe8e1df2f1cc5ba480b12](https://user-images.githubusercontent.com/97243835/155855469-7a173445-58a7-4046-8192-e67fd28eb126.jpg)
