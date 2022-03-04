@@ -58,6 +58,7 @@ BILL OF MATERIALS
 
 
 Assembly of subsystems
-![IMG_20220301_203027](https://user-images.githubusercontent.com/97243835/156747219-e8f6a4e2-efe1-4095-9861-e5cc558582e4.jpg)
 
+
+![IMG_20220301_202633](https://user-images.githubusercontent.com/97243835/156752433-b222b7bd-6ead-4d6a-90be-2685abc71687.png)
 
