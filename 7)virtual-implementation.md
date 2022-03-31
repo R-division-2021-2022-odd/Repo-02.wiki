@@ -22,9 +22,8 @@ BILL OF MATERIALS
 
 
 # SUBSYSTEM 2(CRUSHING UNIT)
-![IMG_20220226_235832](https://user-images.githubusercontent.com/97243835/155855502-5e12b070-133d-4406-b54c-38e8b5517895.jpg)
-3D MODEL FOR CRUSHING UNIT
-![IMG_20220301_203146](https://user-images.githubusercontent.com/97243835/156746693-efb49efa-92ff-43e9-9675-f18f42e8e723.jpg)
+![WhatsApp Image 2022-03-31 at 10 56 49 PM](https://user-images.githubusercontent.com/97234504/161115683-53435448-683c-42a4-82bf-61f965acf2db.jpeg)
+
 
 CIRCUIT DAIGRAM
 ![Screenshot_2022-02-26-23-49-40-94_40deb401b9ffe8e1df2f1cc5ba480b12](https://user-images.githubusercontent.com/97243835/155855571-6fb3c188-39bc-4511-b921-b62e8fcb4d7c.jpg)
