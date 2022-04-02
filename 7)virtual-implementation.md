@@ -1,7 +1,7 @@
 # SUBSYSTEM 1 
 3D MODEL FOR INTAKE OF CUPS
-![WhatsApp Image 2022-03-31 at 10 56 49 PM (1)](https://user-images.githubusercontent.com/97234504/161115403-7774ea4d-d94a-4e8a-8e74-09eb4f92a12f.jpeg)
 
+![IMG_20220301_202835](https://user-images.githubusercontent.com/97243835/161395442-160784a3-e04a-4f66-9c44-896f430c941d.jpg)
 
 
 
@@ -60,6 +60,5 @@ BILL OF MATERIALS
 
 Assembly of subsystems
 
-
-![IMG_20220301_202633](https://user-images.githubusercontent.com/97243835/156752433-b222b7bd-6ead-4d6a-90be-2685abc71687.png)
+![WhatsApp Image 2022-03-31 at 10 56 49 PM (1)](https://user-images.githubusercontent.com/97234504/161115403-7774ea4d-d94a-4e8a-8e74-09eb4f92a12f.jpeg)
 
